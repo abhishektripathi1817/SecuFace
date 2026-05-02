@@ -1,0 +1,21 @@
+# install necessary dependencies for Adversarial Imaging project
+
+##### Core scientific packages
+numpy>=1.26,<2.1
+matplotlib>=3.8,<3.11
+
+##### Deep Learning packages
+# TensorFlow wheels are available for Python 3.10-3.11 for this project setup.
+tensorflow==2.15.1; python_version < "3.12"
+
+##### Machine learning packages
+scikit-learn>=1.4,<1.6
+
+#### Adversarial robustness toolbox
+adversarial-robustness-toolbox>=1.17,<1.19
+
+#### Image manipulation
+opencv-python>=4.9,<4.11
+
+#### Dashboard
+streamlit>=1.33,<1.45
